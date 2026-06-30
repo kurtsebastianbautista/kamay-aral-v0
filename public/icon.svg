@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Blue background -->
+  <rect width="512" height="512" rx="96" fill="#0038A8"/>
+  <!-- Hand outline: palm + 5 fingers in white, simplified FSL "K" handshape -->
+  <!-- Palm -->
+  <rect x="176" y="260" width="160" height="130" rx="24" fill="white"/>
+  <!-- Thumb -->
+  <rect x="136" y="300" width="54" height="80" rx="27" fill="white"/>
+  <!-- Index finger -->
+  <rect x="196" y="148" width="44" height="130" rx="22" fill="white"/>
+  <!-- Middle finger -->
+  <rect x="252" y="136" width="44" height="142" rx="22" fill="white"/>
+  <!-- Ring finger -->
+  <rect x="308" y="160" width="40" height="118" rx="20" fill="white"/>
+  <!-- Pinky -->
+  <rect x="340" y="200" width="36" height="96" rx="18" fill="white"/>
+  <!-- Gold accent bar -->
+  <rect x="112" y="436" width="288" height="18" rx="9" fill="#FCD116"/>
+</svg>
